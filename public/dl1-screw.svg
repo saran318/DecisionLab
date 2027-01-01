@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <linearGradient id="seat" x2=".4" y2="1">
+      <stop stop-color="#524329"/><stop offset=".6" stop-color="#beac90"/><stop offset="1" stop-color="#fff7e9"/>
+    </linearGradient>
+    <linearGradient id="steel" x1=".15" y1="0" x2=".8" y2="1">
+      <stop stop-color="#fff6dd"/><stop offset=".36" stop-color="#d2c2a6"/>
+      <stop offset=".68" stop-color="#8e7d63"/><stop offset="1" stop-color="#c7b599"/>
+    </linearGradient>
+  </defs>
+  <circle cx="12" cy="12" r="12" fill="url(#seat)"/>
+  <circle cx="12" cy="12" r="9.5" fill="#433729"/>
+  <circle cx="11.8" cy="11.5" r="8.2" fill="url(#steel)"/>
+  <g transform="rotate(26 12 12)" stroke-linecap="round" stroke-width="2.7">
+    <path d="M7 12.6h10M12 7.6v10" stroke="#fff0ca"/>
+    <path d="M7 11.5h10M12 6.5v10" stroke="#473b2b"/>
+    <circle cx="12" cy="11.5" r="1.8" fill="#231c14"/>
+  </g>
+</svg>
