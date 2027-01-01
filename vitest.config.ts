@@ -3,6 +3,12 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
+  define: {
+    "import.meta.env.VITE_AUTH_ENABLED": JSON.stringify("false"),
+    "import.meta.env.VITE_COGNITO_USER_POOL_ID": JSON.stringify(""),
+    "import.meta.env.VITE_COGNITO_CLIENT_ID": JSON.stringify(""),
+    "import.meta.env.VITE_COGNITO_DOMAIN": JSON.stringify(""),
+  },
   test: {
     environment: "jsdom",
     globals: true,

@@ -201,6 +201,6 @@ describe("DecisionLab app flows", () => {
 
   it("renders 404 NotFoundPage for unknown routes", () => {
     renderAt("/unknown-route");
-    expect(screen.getByText("Page not found.")).toBeInTheDocument();
+    expect(screen.getByText("Page not found")).toBeInTheDocument();
   });
 });
