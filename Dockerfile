@@ -27,4 +27,5 @@ EXPOSE 8000
 
 # Exactly ONE worker: keeps in-memory approval/rate state consistent and
 # stays well within Render Free's 512 MB memory allowance.
-CMD ["sh", "-c", "exec uvicorn backend.api:app --host 0.0.0.0 --port ${PORT:-8000} --workers 1"]
+# --proxy-headers trusts Render's TLS-terminating reverse proxy headers.
+CMD ["sh", "-c", "exec uvicorn backend.api:app --host 0.0.0.0 --port ${PORT:-8000} --workers 1 --proxy-headers --forwarded-allow-ips=*"]
