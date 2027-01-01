@@ -11,7 +11,7 @@ logs/
 *.log
 .neon
 node_modules/
-data/
+/data/
 *.sqlite3
 *.sqlite3-*
 dist/
